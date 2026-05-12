@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+deepword.log
+/tmp/deepword_*.pdf
+/tmp/deepword_images/
